@@ -1,0 +1,116 @@
+<div class="min-h-screen bg-gray-50">
+  <!-- Navbar -->
+  <header class="bg-[#3F51B5] text-white py-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center px-4">
+      <div class="flex items-center gap-2">
+        <img
+          src="assets/images/placeholder-img.jpg"
+          alt="Logo Icon"
+          class="rounded-full h-[28px] w-[28px]"
+        />
+        <h1 class="text-2xl font-bold">QC Inspection</h1>
+      </div>
+      <nav>
+        <a [routerLink]="['login']" class="px-4 py-2 hover:underline">Login</a>
+        <!-- <a href="#download" class="px-4 py-2 hover:underline">Download App</a>
+        <a href="#contact" class="px-4 py-2 hover:underline">Contact</a> -->
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-[#3F51B5] text-white py-20 text-center">
+    <h2 class="text-4xl font-extrabold mb-4">Simplify Vehicle Inspections</h2>
+    <p class="text-lg mb-6">
+      QC Inspection is your ultimate solution for inspecting construction
+      vehicles. Upload infected images, track issues, and generate reports
+      effortlessly.
+    </p>
+    <a
+      href="#download"
+      class="bg-white text-[#3F51B5] px-8 py-3 rounded-full shadow-lg font-bold hover:bg-gray-100"
+    >
+      Get the App
+    </a>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-[#3F51B5] mb-8">
+        Features
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+          <img
+            src="assets/icons/inspection.png"
+            alt="Inspect Vehicles"
+            class="h-16 mx-auto mb-4"
+          />
+          <h3 class="text-lg font-bold text-[#3F51B5]">Inspect Vehicles</h3>
+          <p class="text-gray-700">
+            Evaluate vehicles on parameters like condition, performance, and
+            damage.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+          <img
+            src="assets/icons/upload.png"
+            alt="Upload Images"
+            class="h-16 mx-auto mb-4"
+          />
+          <h3 class="text-lg font-bold text-[#3F51B5]">Upload Images</h3>
+          <p class="text-gray-700">
+            Easily upload images to document and analyze issues visually.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+          <img
+            src="assets/icons/pdf.png"
+            alt="Generate Reports"
+            class="h-16 mx-auto mb-4"
+          />
+          <h3 class="text-lg font-bold text-[#3F51B5]">Generate Reports</h3>
+          <p class="text-gray-700">
+            Automatically generate detailed reports for inspections.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section id="download" class="py-16 bg-white">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold text-[#3F51B5] mb-6">Download the App</h2>
+      <p class="text-lg mb-8">
+        Start your vehicle inspections today! Download QC Inspection now.
+      </p>
+      <div class="flex justify-center gap-4">
+        <button
+          href="#"
+          class="bg-[#3F51B5] text-white px-6 py-3 rounded-full shadow-md hover:bg-[#5A65D1]"
+        >
+          Download for iOS
+        </button>
+        <button
+          (click)="downloadApkFile()"
+          class="bg-[#3F51B5] cursor-pointer text-white px-6 py-3 rounded-full shadow-md hover:bg-[#5A65D1]"
+        >
+          Download for Android
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-[#3F51B5] text-white py-8">
+    <div class="container mx-auto text-center">
+      <p class="text-lg font-bold">Contact Us</p>
+      <p>Email: support&#64;qcinspection.com | Phone: +91 8197697717</p>
+      <p class="text-sm mt-4">
+        &copy; 2024 QC Inspection. All rights reserved.
+      </p>
+    </div>
+  </footer>
+</div>
